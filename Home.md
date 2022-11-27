@@ -6,3 +6,7 @@ Welcome to first wiki - unix commands cheat sheet
 # take
 # cat
 # touch
+# open .
+# brew list | wc -l
+# history
+
